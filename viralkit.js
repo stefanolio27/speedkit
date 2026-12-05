@@ -1,5 +1,5 @@
 SpeedKitVersion._recibe({
-  "version": "1.3.0",
+  "version": "1.3.2",
   "url": "https://stefanolio.com/mi-viral-kit",
-  "nota": "Nuevo Bounce en Textos, Líneas nuevas, Flicker y Shockwave mejorados, tamaño de Píxel y color de Explosión a mano"
+  "nota": "Ya se activa aunque tu usuario de Windows lleve espacios o tildes"
 });
