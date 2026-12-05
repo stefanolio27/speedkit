@@ -8,7 +8,7 @@
    nota    : opcional. Si la dejas en "" solo dice que hay versión nueva. */
 
 SpeedKitVersion._recibe({
-  "version": "1.2.3",
+  "version": "1.2.5",
   "url": "https://stefanolio.com/mi-speed-kit",
-  "nota": "SubKit: arreglo para Mac y mejoras en los subtítulos"
+  "nota": "Ya se activa aunque tu usuario de Windows lleve espacios o tildes"
 });
